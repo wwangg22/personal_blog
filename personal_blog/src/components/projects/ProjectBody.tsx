@@ -7,6 +7,12 @@ import Image from 'next/image';
 // compact project data (title, placeholder image, one‑liner)
 const projects = [
   {
+    id: "rebot-arm",
+    title: "Placing Rice Krispies in a Basket",
+    img: "/data/thumbnails/rebot_thumbnail.jpg",
+    desc: "A reBot arm picks up Rice Krispies and places them in a basket, using a π0.5 policy fine-tuned on my own demos.",
+  },
+  {
   id: "vlsi",
   title: "VLSI 8-bit Microprocessor Core",
   img: "/data/vlsi/final_layout.png",
